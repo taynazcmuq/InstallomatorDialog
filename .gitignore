@@ -1,0 +1,13 @@
+# macOS / editor cruft
+.DS_Store
+**/.DS_Store
+*.bak
+*.log
+*.swp
+
+# Local agent / editor config
+.claude/
+.cursor/
+
+# Project guidance for Claude Code — do not publish
+CLAUDE.md
